@@ -84,7 +84,7 @@ if __name__ == "__main__":
     while True:
         with open("dimdata", "r") as dimdata:
             command = input("Enter command (help for a list of commands): ")
-            if command == "exit" or command == "quit":
+            if command == "exit" or "quit":
                 quit()
             elif command == "help":
                 print("\n\t\tHelp Menu\n\nCommands:\nexit or quit: Close the program\nid: enter a dimension ID after ':' to get the simplest keyword\nkeyword: gives you the simplest keyword from the keyword entered, useful for making texts shorter")
