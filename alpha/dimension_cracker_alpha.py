@@ -80,7 +80,7 @@ if __name__ == "__main__":
             elif ansr == "n":
                 quit()
             elif ansr == "h":
-                print("Dimension Cracker needs to create an ~12GB file of binary data in order to be able to immediately output any dimension keyword from the ID. Be careful, it might be hard for your computer!(it wont blow up though, dot be worried!)")
+                print("Dimension Cracker needs to create an ~12GB file of binary data in order to be able to immediately output any dimension keyword from the ID. Be careful, it might be hard for your computer! (it wont blow up though, don't be worried!)")
     while True:
         with open("dimdata", "r") as dimdata:
             command = input("Enter command (help for a list of commands): ")
