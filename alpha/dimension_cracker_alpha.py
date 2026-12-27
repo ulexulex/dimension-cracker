@@ -92,7 +92,7 @@ if __name__ == "__main__":
                 id= int(command[3:])
                 data = readkw(dimdata,id)
                 print(f"Keyword for {command[3:]} is {data}")
-            elif command[0:7] == "keyword":
-                id = get_id(command[8:])
+            elif command[0:7] == "kw":
+                I'd = get_id(command[8:])
                 data = readkw(dimdata, id)
                 print(f"A simpler keyword for {command[8:]} is {data}")
